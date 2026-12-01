@@ -1,0 +1,15 @@
+<!-- IntelliJ에서 가짜 푸시 API 서버을 바로 실행하기 위한 공유 실행 구성이다. -->
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Push Mock API" type="Application" factoryName="Application">
+    <!-- 실행 진입점인 main 메서드가 선언된 클래스의 전체 이름이다. -->
+    <option name="MAIN_CLASS_NAME" value="mock.MockPushApi" />
+    <!-- 메인 소스 모듈의 컴파일 결과와 라이브러리를 사용한다. -->
+    <module name="kafka_study.main" />
+    <!-- Java 기본 문자 인코딩과 표준 출력·오류 출력 인코딩을 모두 UTF-8로 맞춘다. -->
+    <option name="VM_PARAMETERS" value="-Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8" />
+    <!-- 상대 경로를 해석할 작업 폴더는 이 프로젝트의 루트 디렉터리다. -->
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <!-- 실행 전에 IDE가 소스를 빌드해 변경한 코드가 반영되도록 한다. -->
+    <method v="2"><option name="Make" enabled="true" /></method>
+  </configuration>
+</component>
