@@ -18,7 +18,7 @@ public class PushApiException extends IOException {
     public int statusCode() { return statusCode; }
 
     // 408은 요청 시간 초과, 429는 호출 제한, 5xx는 서버 측 오류이므로 재시도 대상으로 본다.
-    public boolean isRetryable() {
+    public boolean isRetryable() { 
         // 그 밖의 비성공 응답은 현재 요청을 반복해도 해결되지 않는 것으로 분류한다.
         return statusCode == 408 || statusCode == 429 || statusCode >= 500;
     }
